@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="360" viewBox="0 0 1080 360" role="img" aria-labelledby="title desc">
+  <title id="title">Résumé Workflow</title>
+  <desc id="desc">A local workflow in three steps: catalog, select, and review.</desc>
+  <rect width="1080" height="360" rx="28" fill="#121626"/>
+  <path d="M0 235H1080M730 0V360M850 0V360M970 0V360M690 80H1080M690 160H1080M690 310H1080" stroke="#333a56" opacity=".58"/>
+  <path d="M40 24h70M40 24v28" fill="none" stroke="#9faaf9" stroke-width="2"/>
+  <text x="56" y="89" fill="#adb7ff" font-family="ui-monospace,monospace" font-size="18" letter-spacing="4">LOCAL TOOLS / 01</text>
+  <text x="52" y="174" fill="#f4f5fa" font-family="system-ui,sans-serif" font-size="65" font-weight="720" letter-spacing="-2.5">Résumé Workflow</text>
+  <text x="56" y="227" fill="#c6cce1" font-family="system-ui,sans-serif" font-size="26">Turn your experience library into a focused résumé.</text>
+  <g font-family="ui-monospace,monospace" font-size="16" letter-spacing="1.2">
+    <rect x="56" y="268" width="170" height="44" rx="10" fill="#293357"/>
+    <text x="75" y="296" fill="#e1e5ff">01  CATALOG</text>
+    <rect x="243" y="268" width="160" height="44" rx="10" fill="#293357"/>
+    <text x="261" y="296" fill="#e1e5ff">02  SELECT</text>
+    <rect x="421" y="268" width="165" height="44" rx="10" fill="#293357"/>
+    <text x="441" y="296" fill="#e1e5ff">03  REVIEW</text>
+  </g>
+  <g transform="translate(836 86) rotate(9)">
+    <rect x="-11" y="11" width="130" height="173" rx="13" fill="#292f50" stroke="#737fa7" stroke-width="2"/>
+    <rect width="130" height="173" rx="13" fill="#e9edff"/>
+    <path d="M20 26h75M20 42h49M20 68h87M20 82h87M20 96h60M20 120h87M20 134h71" fill="none" stroke="#7077a0" stroke-width="5" stroke-linecap="round"/>
+    <path d="M20 26h75M20 68h30M20 120h32" fill="none" stroke="#393ca1" stroke-width="5" stroke-linecap="round"/>
+  </g>
+</svg>
