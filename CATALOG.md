@@ -1,6 +1,6 @@
 # Experience catalog
 
-University of Maryland, College Park · B.S. Computer Engineering · ACES Cybersecurity Honors Program · Expected May 2028
+University of Maryland, College Park · B.S. Computer Engineering · ACES Cybersecurity Honors Program · Expected May 2029
 
 This public catalog is a subset of the private evidence library. The role, claim and scope of each entry are stated separately from where the work can be viewed.
 

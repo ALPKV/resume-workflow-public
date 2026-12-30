@@ -1,7 +1,7 @@
 {
   "name": "Aathyanth Lekshman",
   "headline": "Computer Engineering · Software, data & embedded systems",
-  "education": "University of Maryland, College Park · B.S. Computer Engineering · ACES Cybersecurity Honors Program · Expected May 2028",
+  "education": "University of Maryland, College Park · B.S. Computer Engineering · ACES Cybersecurity Honors Program · Expected May 2029",
   "projects": [
     {"id":"terpcop","title":"TerpCop","tags":["React","TypeScript","FastAPI","PostgreSQL","Supabase"],"summary":"Built the React and TypeScript frontend for a four-person campus marketplace team, including a live auction panel. Implemented buyer-only order history and helped move the API to Supabase’s transaction pooler.","url":"https://github.com/ALPKV/terpcop-demo"},
     {"id":"stumps","title":"STUMPS","tags":["JavaScript","Node.js","Product"],"summary":"Contributed scoring and match-format changes to a collaborative cricket scorer, including runs-first entry, extras and wickets, indoor format support, and a Node.js startup fix.","url":"https://cricketscorers.com"},
